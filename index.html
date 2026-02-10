@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7b1c8" />
+  <title>Mirabel — Do You Love Me?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-particles" id="bgParticles" aria-hidden="true"></div>
+  <div class="floating-petals" id="petalLayer" aria-hidden="true"></div>
+
+  <main class="app">
+    <section class="landing" id="landingScreen">
+      <button class="rose-button" id="roseButton" aria-label="Open romantic experience">
+        <span class="sparkle sparkle-1"></span>
+        <span class="sparkle sparkle-2"></span>
+        <span class="sparkle sparkle-3"></span>
+        <span class="sparkle sparkle-4"></span>
+        <span class="rose-text">Mirabel —<br />Do You Love Me?</span>
+      </button>
+    </section>
+
+    <section class="experience" id="experienceScreen" aria-live="polite">
+      <div class="rose-frame-wrap">
+        <div class="rose-frame">
+          <video
+            id="romanticVideo"
+            class="rose-video"
+            src="snaptik_7605165745714122004_hd.mp4"
+            muted
+            playsinline
+            preload="metadata"
+            loop
+          ></video>
+        </div>
+      </div>
+
+      <aside class="message-panel">
+        <div class="message-scroll-track">
+          <p class="love-message">
+            My dearest Mirabel, every second with you feels like moonlight dancing on roses.
+            Your smile is my sunrise, your voice is my favorite melody, and your love is the
+            place my heart always returns to. If forever had a name, it would be yours.
+            I choose you in every lifetime, every dream, every heartbeat. 💖
+          </p>
+          <p class="love-message" aria-hidden="true">
+            My dearest Mirabel, every second with you feels like moonlight dancing on roses.
+            Your smile is my sunrise, your voice is my favorite melody, and your love is the
+            place my heart always returns to. If forever had a name, it would be yours.
+            I choose you in every lifetime, every dream, every heartbeat. 💖
+          </p>
+        </div>
+      </aside>
+
+      <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <audio
+    id="bgAudio"
+    src="https://ik.imagekit.io/oquhpev2h/snaptik_7596295145901788434_v3-_AudioTrimmer.com_.mp3"
+    preload="auto"
+    loop
+  ></audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
